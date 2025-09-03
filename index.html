@@ -1,0 +1,41 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jam Masjid Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Jam Masjid Digital</h1>
+
+    <div class="clock" id="clock">00:00:00</div>
+    <div id="date"></div>
+
+    <h2>Jadwal Salat Hari Ini</h2>
+    <table>
+      <tbody>
+        <tr><td>Subuh (Fajr)</td><td id="fajr"></td></tr>
+        <tr><td>Dzuhur (Dhuhr)</td><td id="dhuhr"></td></tr>
+        <tr><td>Ashar (Asr)</td><td id="asr"></td></tr>
+        <tr><td>Maghrib</td><td id="maghrib"></td></tr>
+        <tr><td>Isya (Isha)</td><td id="isha"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="next-prayer">
+      <h3>Adzan Berikutnya</h3>
+      <div>Shalat: <span id="nextPrayerName">-</span></div>
+      <div>Waktu: <span id="nextPrayerTime">-</span></div>
+      <div>Hitung Mundur: <span id="countdown">-</span></div>
+    </div>
+
+    <!-- Ganti src audio dengan file adzan Anda -->
+    <audio id="adzanAudio" src="https://example.com/adzan.mp3" preload="auto"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
